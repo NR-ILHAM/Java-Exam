@@ -62,17 +62,17 @@ public class Main {
         
         acc.setAccountNumber("Nafis2932");
         acc.setBalance(1000.0);
-       acc.displayAccountInfo();
+        acc.displayAccountInfo();
 
         
         acc.deposit(500.0);
-         acc.deposit(500.0);
-            acc.withdraw(300.0);
-          acc.deposit(500.0);
+        acc.deposit(500.0);
+        acc.withdraw(300.0);
+        acc.deposit(500.0);
 
         
         acc.withdraw(-300.0);
-           acc.withdraw(1300.0);
+        acc.withdraw(1300.0);
            
        
         acc.withdraw(1500.0);
